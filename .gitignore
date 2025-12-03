@@ -1,0 +1,30 @@
+--- PRIMARY APPLICATION FILES ---
+
+*.pyc
+pycache/
+venv/
+.env
+
+--- STREAMLIT & PYTHON ---
+
+.streamlit/
+*.log
+.DS_Store
+
+--- DATA & AI SECRETS (NEVER COMMIT) ---
+
+1. Local Database & Embeddings
+
+my_local_brain/
+
+2. User Data Logs
+
+algo_mind_data/
+
+3. Temporary Files (Created during runtime)
+
+temp.json
+temp_syllabus.pdf
+temp_audio.mp3
+temp_chatgpt.json
+.toon              # All custom history files (master_history.toon, chat_.toon
