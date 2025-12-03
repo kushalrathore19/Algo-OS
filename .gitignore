@@ -23,8 +23,17 @@ algo_mind_data/
 
 3. Temporary Files (Created during runtime)
 
+Core Temporary Files
+
 temp.json
 temp_syllabus.pdf
 temp_audio.mp3
 temp_chatgpt.json
-.toon              # All custom history files (master_history.toon, chat_.toon
+*.toon
+
+Global Exclusions for Generated & Personal Data
+
+*.json                # Excludes conversations.json, my_chatgpt_data.json
+*.env                 # Excludes algo.env
+*.mp3                 # Excludes temp.mp3 and temp_audio.mp3
+*.html                # Excludes chat.html
